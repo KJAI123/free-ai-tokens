@@ -26,6 +26,8 @@ curl -fsSL https://raw.githubusercontent.com/KJAI123/free-ai-tokens/main/deals.j
       {provider: $d.provider, amount, period, model, deadline: $d.deadline, url: $d.url}'
 ```
 
+例如，百炼新人额度条目 `deep-bailian-newuser-quota` 中的 `period: once` 表示一次性发放，`pool` 标识各模型独立的额度池。统计每月重复发放的额度时应排除这类记录。可按[百炼北京地域新人额度攻略](https://tokenmost.com/guides/bailian-70.html?utm_source=github_dataset&utm_medium=readme&utm_campaign=free_ai_quota&utm_content=bailian_model_pools)核对适用模型，并在控制台查看各池的到期日。
+
 The dataset keeps tokens, credits, requests, and currency in their original units. The mirror workflow checks the TokenMost source repository twice daily and publishes changed files from the same revision. See the [source project](https://github.com/KJAI123/tokenmost), [mirror runs](https://github.com/KJAI123/free-ai-tokens/actions/workflows/refresh.yml) and [curated Chinese guide](https://github.com/KJAI123/awesome-free-ai-tokens-cn).
 
 数据采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权，引用时请注明来源 TokenMost。
