@@ -4,6 +4,12 @@ TokenMost 收录免费模型、积分、试用金、折扣和历史活动，每�
 
 [比较免费 AI API](https://tokenmost.com/free-ai-api.html?utm_source=github_dataset) · [平台目录](https://tokenmost.com/platform/?utm_source=github_dataset) · [领取攻略](https://tokenmost.com/guides/?utm_source=github_dataset) · [已核验免费权益 RSS](https://tokenmost.com/verified.xml)
 
+<!-- SUMMARY START -->
+## 当前可领的免费大模型 API 额度
+
+首次同步后由镜像工作流自动填充。
+<!-- SUMMARY END -->
+
 ## 数据文件
 
 | 文件 | 内容 |
@@ -13,6 +19,7 @@ TokenMost 收录免费模型、积分、试用金、折扣和历史活动，每�
 | `rss.xml` | 完整公开情报流，含折扣和历史权益。 |
 | `llms.txt`、`llms-full.txt` | 平台索引及可引用的额度说明。 |
 | `sitemap.xml` | 主站的规范页面地址。 |
+| `free-llm-api-summary.md` | 当前可领的免费额度汇总（Markdown，每日更新），与本页上方汇总区同源。 |
 
 ## 使用示例
 

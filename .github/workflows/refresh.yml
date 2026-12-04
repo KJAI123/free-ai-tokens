@@ -30,14 +30,33 @@ jobs:
             /rss.xml
             /sitemap.xml
             /verified.xml
+            /free-llm-api-summary.md
       - name: Refresh the public files
         run: |
           set -eu
-          for file in deals.json llms.txt llms-full.txt rss.xml sitemap.xml verified.xml; do
+          for file in deals.json llms.txt llms-full.txt rss.xml sitemap.xml verified.xml free-llm-api-summary.md; do
             test -s "_upstream/$file"
             cp "_upstream/$file" "$file"
             git add -- "$file"
           done
+      - name: Splice the summary into README
+        run: |
+          set -eu
+          python3 - <<'PY'
+          import pathlib, re
+          summary = pathlib.Path('free-llm-api-summary.md').read_text(encoding='utf-8').strip()
+          p = pathlib.Path('README.md')
+          s = p.read_text(encoding='utf-8')
+          block = '<!-- SUMMARY START -->\n' + summary + '\n<!-- SUMMARY END -->'
+          new, n = re.subn(r'<!-- SUMMARY START -->.*?<!-- SUMMARY END -->', lambda m: block, s, count=1, flags=re.S)
+          if n != 1:
+              raise SystemExit('README 缺少 SUMMARY 标记')
+          p.write_text(new, encoding='utf-8')
+          PY
+          git add README.md
+      - name: Commit and push
+        run: |
+          set -eu
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
