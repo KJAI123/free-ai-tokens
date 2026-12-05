@@ -42,13 +42,11 @@
   </url>
   <url>
     <loc>https://tokenmost.com/platform/qoder%E9%98%BF%E9%87%8C.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://tokenmost.com/platform/%E8%AE%AF%E9%A3%9E.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -64,7 +62,6 @@
   </url>
   <url>
     <loc>https://tokenmost.com/platform/%E9%98%BF%E9%87%8C%E4%BA%91.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -90,13 +87,11 @@
   </url>
   <url>
     <loc>https://tokenmost.com/platform/%E4%B8%83%E7%89%9B%E4%BA%91.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://tokenmost.com/platform/%E8%85%BE%E8%AE%AF.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -117,7 +112,6 @@
   </url>
   <url>
     <loc>https://tokenmost.com/platform/%E7%A1%85%E5%9F%BA%E6%B5%81%E5%8A%A8.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -173,7 +167,6 @@
   </url>
   <url>
     <loc>https://tokenmost.com/platform/openrouter.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -333,17 +326,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tokenmost.com/platform/minimax-code.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://tokenmost.com/platform/%E5%8D%8E%E4%B8%BA%E6%9E%9C%E5%8A%9E.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://tokenmost.com/platform/%E5%8D%8E%E4%B8%BA%E7%A0%81%E9%81%93.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -364,11 +347,6 @@
   </url>
   <url>
     <loc>https://tokenmost.com/platform/%E8%85%BE%E8%AE%AF%E4%BA%91-adp.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://tokenmost.com/platform/elevenlabs.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -433,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tokenmost.com/guides/free-gpu-compute-claim-guide.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tokenmost.com/guides/free-tier-survival.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -463,6 +446,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tokenmost.com/guides/token-too-expensive-free-alternatives.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tokenmost.com/guides/volc-daily.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -484,13 +472,13 @@
   </url>
   <url>
     <loc>https://tokenmost.com/llms.txt</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://tokenmost.com/llms-full.txt</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
