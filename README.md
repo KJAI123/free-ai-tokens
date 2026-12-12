@@ -4,6 +4,12 @@ TokenMost 收录免费模型、积分、试用金、折扣和历史活动，每�
 
 [比较免费 AI API](https://tokenmost.com/free-ai-api.html?utm_source=github_dataset) · [平台目录](https://tokenmost.com/platform/?utm_source=github_dataset) · [领取攻略](https://tokenmost.com/guides/?utm_source=github_dataset) · [已核验免费权益 RSS](https://tokenmost.com/verified.xml)
 
+## Using the dataset in English
+
+To budget API calls, first check the unit and reset period. OpenRouter counts a shared pool of free requests across models. Groq lists both request and token limits for individual models. A signup grant can cover a first test but only a recurring allowance belongs in a monthly budget.
+
+[Compare free AI API quotas in English](https://tokenmost.com/free-llm-api-summary-en.html?utm_source=github_dataset&utm_medium=readme&utm_campaign=free_ai_quota&utm_content=en_quota_tables). TokenMost maintains these tables with provider rule links, model restrictions and the date each entry was checked.
+
 <!-- SUMMARY START -->
 # AI 免费额度速查
 
