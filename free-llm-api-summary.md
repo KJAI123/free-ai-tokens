@@ -6,6 +6,7 @@
 
 | 权益 | 额度 | 核验日期 |
 | --- | --- | --- |
+| [MegaSeek](https://tokenmost.com/platform/megaseek.html#deal-megaseek-free-daily) | 1 亿 Token/日 | 2026-12-25 |
 | [QuWork](https://tokenmost.com/platform/quwork.html#deal-quwork-free-points) | 100 积分/日 | 2026-12-12 |
 | [OpenRouter](https://tokenmost.com/platform/openrouter.html#deal-openrouter-free) | 50 次请求/日 | 2026-12-07 |
 | [Groq](https://tokenmost.com/platform/groq.html#deal-groq-free) | 20 万 Token/日 | 2026-12-20 |
@@ -28,7 +29,6 @@
 | [Electron Hub](https://tokenmost.com/platform/electron-hub.html#deal-electronhub-free-weekly) | $0.25/周 | 2026-12-12 |
 | [Vikasit AI](https://tokenmost.com/platform/vikasit-ai.html#deal-vikasit-nova-free) | 200 万 Token/日 | 2026-12-12 |
 | [Free.ai](https://tokenmost.com/platform/free.ai.html#deal-freeai-selfhosted-chat) | 3 万 Token/日 | 2026-12-07 |
-| [Experiential Labs](https://tokenmost.com/platform/experiential-labs.html#deal-experiential-core-free) | 100 万 Token/日 | 2026-12-14 |
 | [DreamPrompting](https://tokenmost.com/platform/dreamprompting.html#deal-dreamprompting-free) | 50 万 Token/日 | 2026-12-07 |
 | [Suno](https://tokenmost.com/platform/suno.html#deal-suno-free-daily) | 50 积分/日 | 2026-12-12 |
 | [Manus](https://tokenmost.com/platform/manus.html#deal-manus-free-credits) | 300 积分/日 | 2026-12-12 |
@@ -63,6 +63,7 @@
 | [Tavily](https://tokenmost.com/platform/tavily.html#deal-tavily-researcher-monthly) | 1,000 积分/月 | 2026-12-24 |
 | [PhanthyWork](https://tokenmost.com/platform/phanthywork.html#deal-phanthywork-free-monthly) | 3,000 积分/月 | 2026-12-24 |
 | [千问办公](https://tokenmost.com/platform/%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC.html#deal-qwenwork-invite-28cny) | ¥28/月 | 2026-12-24 |
+| [Capy](https://tokenmost.com/platform/capy.html#deal-capy-free-models) | 100 积分/月 | 2026-12-25 |
 
 ## 新人一次性 / 限时试用
 
@@ -91,6 +92,7 @@
 | [Qoder CN（阿里）](https://tokenmost.com/platform/qoder%E9%98%BF%E9%87%8C.html#deal-deep-qoder-cn-free) | 300 积分 | 2026-12-12 |
 | [潞晨云](https://tokenmost.com/platform/%E6%BD%9E%E6%99%A8%E4%BA%91.html#deal-deep-luchentech-welfare) | 潞晨云首充满 ¥10 送 ¥10 券，体验分享认证可领 ¥50 券 | 2026-12-07 |
 | [文心快码 Comate](https://tokenmost.com/platform/%E7%99%BE%E5%BA%A6.html#deal-deep-comate-signup) | 5,000 积分 | 2026-12-12 |
+| [秒悟 Meoo](https://tokenmost.com/platform/%E7%A7%92%E6%82%9F-meoo.html#deal-meoo-signup-5000credits) | 5,000 积分 | 2026-12-26 |
 | [讯飞开放平台](https://tokenmost.com/platform/%E8%AE%AF%E9%A3%9E.html#deal-deep-xfyun-spark-freepack-r6) | 200 万 Token | 2026-12-12 |
 | [ZCode](https://tokenmost.com/platform/zcode.html#deal-deep-zhipu-trialplan-r7) | 300 万 Token/日 · 500 万 Token/日 | 2026-12-12 |
 | [MonkeyCode](https://tokenmost.com/platform/monkeycode.html#deal-monkeycode-referral) | 5,000 积分 | 2026-12-12 |
@@ -133,6 +135,7 @@
 | [OpenCode](https://tokenmost.com/platform/opencode.html#deal-opencode-zen-free) | 限时免费型号随官方目录滚动 · 免费对话限 OpenCode | 2026-12-12 |
 | [七牛云](https://tokenmost.com/platform/%E4%B8%83%E7%89%9B%E4%BA%91.html#deal-qiniu-kimi-k3-free) | 七牛云免费体验模型换防：Kimi-K3 Free 已转付费（输出 0.1 元/K，12-08 核）；现挂免费体验为 Nemotron 3 Ultra Free 与 Conatus Free | 2026-12-24 |
 | [OVHcloud](https://tokenmost.com/platform/ovhcloud.html#deal-ovh-ai-endpoints-free-models) | 免注册调用 Free 模型 · OpenAI 兼容 API · 文本/TTS/图像 · 模型列表随目录更新 | 2026-12-20 |
+| [dots Studio](https://tokenmost.com/platform/dots-studio.html#deal-dots-studio-note-preview) | 小红系 dots Studio 开源 dots3-note Preview（280B 总参/16B 激活、512K 上下文、文本视觉语音多模态，Apache 2.0），官方 API 开放平台可申请（+86 手机号或小红书扫码登录） | 2026-12-25 |
 
 ## 申请制权益
 
