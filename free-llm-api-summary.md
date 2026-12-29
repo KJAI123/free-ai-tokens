@@ -8,7 +8,6 @@
 | --- | --- | --- |
 | [MegaSeek](https://tokenmost.com/platform/megaseek.html#deal-megaseek-free-daily) | 1 亿 Token/日 | 2026-12-25 |
 | [Groq](https://tokenmost.com/platform/groq.html#deal-groq-free) | 20 万 Token/日 | 2026-12-20 |
-| [SambaNova](https://tokenmost.com/platform/sambanova.html#deal-sambanova-free) | 20 万 Token/日 | 2026-12-12 |
 | [Qoder CN（阿里）](https://tokenmost.com/platform/qoder%E9%98%BF%E9%87%8C.html#deal-qoder-cn-daily-credits) | 100 积分/日 | 2026-12-08 |
 | [Qoder 国际版](https://tokenmost.com/platform/qoder%E9%98%BF%E9%87%8C.html#deal-deep-qoder-daily-credits) | 100 积分/日 | 2026-12-12 |
 | [豆包](https://tokenmost.com/platform/%E8%B1%86%E5%8C%85.html#deal-doubao-daily-quota) | 200 积分/日 | 2026-12-12 |
@@ -27,6 +26,7 @@
 | [DreamPrompting](https://tokenmost.com/platform/dreamprompting.html#deal-dreamprompting-free) | 50 万 Token/日 | 2026-12-07 |
 | [Suno](https://tokenmost.com/platform/suno.html#deal-suno-free-daily) | 50 积分/日 | 2026-12-12 |
 | [Manus](https://tokenmost.com/platform/manus.html#deal-manus-free-credits) | 300 积分/日 | 2026-12-12 |
+| [华为 DevEco Code](https://tokenmost.com/platform/%E5%8D%8E%E4%B8%BA-deveco-code.html#deal-huawei-deveco-code) | 5000 万 Token/日 | 2026-12-30 |
 
 ## 月度额度
 
